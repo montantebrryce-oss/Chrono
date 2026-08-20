@@ -1,0 +1,6 @@
+{
+  "name": "Reminder Assistant",
+  "description": "Ultra-reliable Task & Activity Reminder Assistant for managing daily routines, jobs, schedules, and proactive reminder strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
